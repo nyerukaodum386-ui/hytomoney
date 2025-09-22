@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nyeruka InfoHub</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      margin: 0;
+      background: #f4f4f4;
+      color: #333;
+    }
+
+    header {
+      background: #0078D7;
+      color: white;
+      padding: 2em;
+      text-align: center;
+    }
+
+    nav {
+      background: #005a9e;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      padding: 1em;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      background: #004080;
+    }
+
+    .section {
+      padding: 2em;
+      text-align: center;
+    }
+
+    .card {
+      background: white;
+      margin: 1em auto;
+      padding: 1.5em;
+      max-width: 600px;
+      border-radius: 8px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+
+    .card h2 {
+      color: #0078D7;
+      margin-bottom: 0.5em;
+    }
+
+    .card a {
+      display: inline-block;
+      margin-top: 1em;
+      padding: 0.5em 1em;
+      background: #0078D7;
+      color: white;
+      text-decoration: none;
+      border-radius: 4px;
+    }
+
+    .card a:hover {
+      background: #005a9e;
+    }
+
+    footer {
+      background: #333;
+      color: white;
+      text-align: center;
+      padding: 1.5em;
+      margin-top: 2em;
+    }
+
+    @media (max-width: 600px) {
+      nav {
+        flex-direction: column;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Nyeruka InfoHub</h1>
+    <p>Your gateway to live news, sports, and music updates</p>
+  </header>
+
+  <nav>
+    <a href="#news">News</a>
+    <a href="#sports">Sports</a>
+    <a href="#music">Music</a>
+  </nav>
+
+  <section class="section" id="news">
+    <div class="card">
+      <h2>📰 Latest News</h2>
+      <p>Stay informed with breaking headlines from Nigeria and around the world.</p>
+      <a href="https://www.naijanews.com/2025/09/22/top-nigerian-newspaper-headlines-for-today-monday-22nd-september-2025/" target="_blank">Read News</a>
+    </div>
+  </section>
+
+  <section class="section" id="sports">
+    <div class="card">
+      <h2>🏆 Sports Updates</h2>
+      <p>Catch up on football scores, athlete news, and global sports events.</p>
+      <a href="https://www.marca.com/en/soccer/laliga-ea-sports/barcelona-getafe/2025/09/21/01_0101_20250921_178_1450-live.html" target="_blank">View Sports</a>
+    </div>
+  </section>
+
+  <section class="section" id="music">
+    <div class="card">
+      <h2>🎶 Trending Music</h2>
+      <p>Explore the hottest tracks and chart-topping hits from around the globe.</p>
+      <a href="https://www.rolltherecord.com/charts" target="_blank">See Music Charts</a>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Nyeruka InfoHub. Powered by live data sources.</p>
+  </footer>
+
+</body>
+</html>
